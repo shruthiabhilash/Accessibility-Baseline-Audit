@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.idea/
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated build files
+node_modules/
+dist/
+build/
+coverage/
