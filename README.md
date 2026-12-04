@@ -109,3 +109,39 @@ Responsibilities:
 - Document keyboard navigation test cases.
 - Verify accessibility improvements.
 - Support future automated testing.
+
+## Local Setup Instructions
+
+Follow these steps to get a local copy of the repository.
+
+### Prerequisites
+
+- Git
+- Visual Studio Code
+- A web browser
+
+### Steps
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/shruthiabhilash/Accessibility-Baseline-Audit.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Accessibility-Baseline-Audit
+   ```
+
+3. Open the project in Visual Studio Code:
+
+   ```bash
+   code .
+   ```
+
+4. Explore the `client/`, `server/`, `docs/`, and `tests/` directories.
+
+### Current Status
+
+The repository currently contains the audit documentation and planned application structure. Frontend and backend implementations have not yet been developed.
