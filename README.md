@@ -69,3 +69,43 @@ Accessibility-Baseline-Audit/
 ## Conclusion
 
 This project establishes an accessibility baseline for the UMANG website and documents areas that may benefit from accessibility improvements. It also demonstrates the use of automated accessibility testing, manual keyboard navigation testing, and structured documentation.
+
+## Architecture Overview
+
+The project follows a monorepo-style structure that separates frontend, backend, documentation, and testing responsibilities.
+
+### 1. Client
+
+The `client/` directory is intended for the frontend application.
+
+Responsibilities:
+- Display accessibility audit findings.
+- Provide an accessible user interface.
+- Allow users to view issues and recommended improvements.
+
+### 2. Server
+
+The `server/` directory is intended for backend services.
+
+Responsibilities:
+- Handle application logic.
+- Provide audit findings to the frontend.
+- Manage and process audit-related data.
+
+### 3. Documentation
+
+The `docs/` directory contains project documentation and audit evidence.
+
+Responsibilities:
+- Maintain the accessibility audit report.
+- Store audit findings and recommendations.
+- Store Lighthouse screenshots and evidence.
+
+### 4. Tests
+
+The `tests/` directory is intended for testing activities.
+
+Responsibilities:
+- Document keyboard navigation test cases.
+- Verify accessibility improvements.
+- Support future automated testing.
