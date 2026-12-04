@@ -53,9 +53,9 @@ Accessibility-Baseline-Audit/
 
 ## Documentation
 
-- `docs/audit-report.md` – Detailed accessibility audit report.
-- `docs/accessibility-audit.xlsx` – Accessibility findings and recommendations.
-- `docs/screenshots/` – Lighthouse audit evidence.
+- `- [Accessibility Audit Report](docs/audit-report.md) – Detailed accessibility audit report.
+- [Accessibility Audit Excel](docs/accessibility-audit.xlsx) – Accessibility findings and recommendations.
+- [Lighthouse Screenshots](docs/screenshots/) – Lighthouse audit evidence.
 
 ## Conclusion
 
