@@ -1,3 +1,4 @@
+
 # Accessibility Baseline Audit – UMANG Website
 
 ## Project Overview
@@ -32,31 +33,39 @@ The audit identifies potential accessibility issues using Google Lighthouse and 
 
 - **Lighthouse Accessibility Score:** 85/100
 - **Keyboard navigation:** All five tested checks passed.
-- **Potential improvements:** Accessible names, focus order, heading structure, search icon semantics and main landmark.
+- **Potential issues and improvement opportunities:** Accessible names, focus order, heading structure, search icon semantics, and main landmark.
 
-Some Lighthouse findings require additional manual verification.
+Some Lighthouse findings require additional manual verification before they can be considered confirmed accessibility issues.
 
 ## Project Structure
 
 ```text
 Accessibility-Baseline-Audit/
 ├── client/
+│   └── README.md
 ├── server/
+│   └── README.md
 ├── docs/
 │   ├── screenshots/
+│   │   ├── README.md
+│   │   ├── heading-order.png
+│   │   ├── missing-main-landmark.png
+│   │   ├── search-icon-accessibility.png
+│   │   └── umang-services-lighthouse.png
 │   ├── README.md
 │   ├── accessibility-audit.xlsx
 │   └── audit-report.md
 ├── tests/
+│   └── README.md
 └── README.md
 ```
 
 ## Documentation
 
-- `- [Accessibility Audit Report](docs/audit-report.md) – Detailed accessibility audit report.
+- [Accessibility Audit Report](docs/audit-report.md) – Detailed accessibility audit report.
 - [Accessibility Audit Excel](docs/accessibility-audit.xlsx) – Accessibility findings and recommendations.
 - [Lighthouse Screenshots](docs/screenshots/) – Lighthouse audit evidence.
 
 ## Conclusion
 
-This project establishes an accessibility baseline for the UMANG website and documents areas that may benefit from accessibility improvements.
+This project establishes an accessibility baseline for the UMANG website and documents areas that may benefit from accessibility improvements. It also demonstrates the use of automated accessibility testing, manual keyboard navigation testing, and structured documentation.
