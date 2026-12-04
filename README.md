@@ -1,2 +1,62 @@
-# Accessibility-Baseline-Audit
-Accessibility audit and repository architecture project for the UMANG website.
+# Accessibility Baseline Audit – UMANG Website
+
+## Project Overview
+
+This project focuses on evaluating the accessibility of the UMANG (Unified Mobile Application for New-age Governance) website.
+
+The audit identifies potential accessibility issues using Google Lighthouse and manual keyboard navigation testing.
+
+## Website Audited
+
+- **Website:** UMANG
+- **URL:** https://web.umang.gov.in/
+- **Pages inspected:** Services page and EPFO service page.
+
+## Objectives
+
+- Evaluate website accessibility.
+- Identify potential accessibility issues.
+- Perform keyboard-only navigation testing.
+- Document findings and recommended improvements.
+- Organize the project using a monorepo-style folder structure.
+
+## Tools Used
+
+- Google Chrome
+- Lighthouse Accessibility Audit
+- Keyboard navigation testing
+- Microsoft Excel
+- GitHub
+
+## Audit Results
+
+- **Lighthouse Accessibility Score:** 85/100
+- **Keyboard navigation:** All five tested checks passed.
+- **Potential improvements:** Accessible names, focus order, heading structure, search icon semantics and main landmark.
+
+Some Lighthouse findings require additional manual verification.
+
+## Project Structure
+
+```text
+Accessibility-Baseline-Audit/
+├── client/
+├── server/
+├── docs/
+│   ├── screenshots/
+│   ├── README.md
+│   ├── accessibility-audit.xlsx
+│   └── audit-report.md
+├── tests/
+└── README.md
+```
+
+## Documentation
+
+- `docs/audit-report.md` – Detailed accessibility audit report.
+- `docs/accessibility-audit.xlsx` – Accessibility findings and recommendations.
+- `docs/screenshots/` – Lighthouse audit evidence.
+
+## Conclusion
+
+This project establishes an accessibility baseline for the UMANG website and documents areas that may benefit from accessibility improvements.
